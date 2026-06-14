@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "allowed_use": "self-owned-private",
+    "distribution": "Do not distribute APKs, ROMs, extracted assets, or derived copyrighted assets.",
+    "content_rule": "Manifest entries store metadata only, never original file content."
+  },
+  "sources": []
+}
+

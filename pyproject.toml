@@ -1,0 +1,10 @@
+[project]
+name = "pocketmon-black-shadow-private-refresh"
+version = "0.1.0"
+description = "Private asset refresh toolkit for locally owned APK/ROM analysis metadata."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
+

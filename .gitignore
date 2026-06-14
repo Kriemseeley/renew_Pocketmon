@@ -1,0 +1,40 @@
+# Local private inputs and extracted copyrighted/derived assets.
+source/*
+!source/.gitkeep
+extracted/*
+!extracted/.gitkeep
+assets/raw/*
+!assets/raw/.gitkeep
+assets/upscaled/*
+!assets/upscaled/.gitkeep
+artifacts/private/*
+!artifacts/private/.gitkeep
+
+# Game/application packages and private binary payloads.
+*.apk
+*.apks
+*.xapk
+*.obb
+*.gba
+*.gbc
+*.gb
+*.nds
+*.sav
+*.save
+*.zip
+*.dex
+*.arsc
+*.so
+
+# Existing local APK-like unpacked input in this workspace.
+kdygqhdmypjb/
+
+# Python/runtime noise.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
